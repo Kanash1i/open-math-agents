@@ -1,0 +1,2 @@
+'A399743.Periodic.cosineMode_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.realize_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,13 @@
+Signed periodic Pascal-row representations of Fibonacci numbers
+Lean research by Kanash1i with Codex assistance, December 2026.
+
+The signed period-five Fibonacci identity used here appears in work by Greg Dresden
+and Yike Li. Classical related identities are due to Andrews, Gupta and Hirschhorn.
+Hirschhorn (1981), formula (2.4), gives the period-five three-base expansion.
+Felix Huber proposed the OEIS minimum-support problem A399743. The qualitative
+fixed-period obstruction and the formal reference code used here come from
+@connoranderson, Left to Solve pull request 36770. Its exact revision and the
+retained portions are documented in upstream/Reference.lean and upstream/NOTICE.
+The quantitative hit bounds, phase certification argument, signed exchanges,
+and their Lean deductions are described in the accompanying notes.
+The source code is distributed under Apache License 2.0.

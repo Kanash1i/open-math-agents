@@ -1,0 +1,2 @@
+'A399743.Periodic.late_hit_iff_one_each' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.unique_even_odd_phases' depends on axioms: [propext, Classical.choice, Quot.sound]

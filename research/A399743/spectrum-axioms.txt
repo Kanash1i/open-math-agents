@@ -1,0 +1,4 @@
+'A399743.Periodic.periodic_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.fibonacci_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.excludes_fibonacci_bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.difference_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]

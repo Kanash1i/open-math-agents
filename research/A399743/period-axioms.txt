@@ -1,0 +1,7 @@
+'Fib743.PeriodSupport.profile_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fib743.PeriodSupport.correlation_le_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fib743.PeriodSupport.support_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fib743.PeriodSupport.even_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fib743.PeriodSupport.odd_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fib743.PeriodSupport.five_dvd_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fib743.PeriodSupport.fixed_residue_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,96 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Compiling Reference.lean
+Compiling Exchange.lean
+Compiling Pell.lean
+'PascalSavings.save_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PascalSavings.save_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PascalSavings.pellRow_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PeriodSupport.lean
+Compiling ExponentialZeros.lean
+'Fib743.ExpZeros.card_power_zeros_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fib743.ExpZeros.card_zeros_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fib743.ExpZeros.no_full_zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PeriodicSpectrum.lean
+'A399743.Periodic.periodic_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling FibonacciSpectrum.lean
+'A399743.Periodic.fibonacci_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.excludes_fibonacci_bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling DifferenceSpectrum.lean
+'A399743.Periodic.difference_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PeriodicCounts.lean
+Compiling PeriodicExceptions.lean
+'A399743.Periodic.finite_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.nonfive_card_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling SparseResidue.lean
+Compiling SparseExceptions.lean
+'A399743.Periodic.sparse_card_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Realization.lean
+'A399743.Periodic.cosineMode_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.realize_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Interpolation.lean
+Compiling SharpPeriodicTest.lean
+'A399743.Periodic.prescribe_phase_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling PhaseRecurrence.lean
+Compiling FiveStep.lean
+'A399743.Periodic.five_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling FiveSignsData.lean
+'A399743.Periodic.five_signs_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.singletonFour_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TernaryFive.lean
+'A399743.Periodic.ternary_fifteen_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.ternary_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.ternary_single_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling SignedClassification.lean
+'A399743.Periodic.late_hit_iff_one_each' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.unique_even_odd_phases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PascalSavings.save_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PascalSavings.save_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PascalSavings.pellRow_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fib743.PeriodSupport.profile_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fib743.PeriodSupport.correlation_le_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fib743.PeriodSupport.support_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fib743.PeriodSupport.even_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fib743.PeriodSupport.odd_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fib743.PeriodSupport.five_dvd_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fib743.PeriodSupport.fixed_residue_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fib743.ExpZeros.no_full_zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fib743.ExpZeros.card_zeros_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fib743.ExpZeros.card_power_zeros_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.complex_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.base_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.base_strictAnti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.periodic_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.fibonacci_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.excludes_fibonacci_bases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.golden_frequency_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.conjugate_frequency_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.difference_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.freqSet_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.diffSet_eq_of_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.diffSet_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.residue_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.agree_class_or_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.block_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.sparse_eventually_misses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.sparse_residue_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.finite_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.nonfive_card_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.sparse_card_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.cosineMode_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.weightedRow_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.realize_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.annihilating_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.exact_zero_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.prescribe_phase_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.recurrence_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.recurrence_misses_after_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.weightedRow_five_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.five_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.five_signs_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.singletonFour_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.ternary_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.ternary_single_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.ternary_fifteen_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.late_hit_iff_one_each' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.unique_even_odd_phases' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 20 modules and 50 named results in a clean directory.

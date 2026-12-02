@@ -1,0 +1,2 @@
+'A399743.Periodic.five_signs_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A399743.Periodic.singletonFour_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
