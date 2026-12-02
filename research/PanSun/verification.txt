@@ -1,0 +1,121 @@
+Standalone PanSun.lean verification
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+mathlib v4.33.1 commit 0df444a360eaa60ab8c11dca51a86af692955474
+Input SHA-256 4feceac74f4669fd738fbb1557f1ca648c3504c0351668034bdfcc27ef3bd4ca
+Source imports: Mathlib
+Search path: mathlib and the packages in its pinned lake-manifest.json.
+  /private/tmp/lts-lean-setup/mathlib/.lake/build/lib/lean
+  /private/tmp/lts-lean-setup/formal-conjectures-9097e2f/.lake/packages/plausible/.lake/build/lib/lean
+  /private/tmp/lts-lean-setup/formal-conjectures-9097e2f/.lake/packages/LeanSearchClient/.lake/build/lib/lean
+  /private/tmp/lts-lean-setup/formal-conjectures-9097e2f/.lake/packages/importGraph/.lake/build/lib/lean
+  /private/tmp/lts-lean-setup/formal-conjectures-9097e2f/.lake/packages/proofwidgets/.lake/build/lib/lean
+  /private/tmp/lts-lean-setup/formal-conjectures-9097e2f/.lake/packages/aesop/.lake/build/lib/lean
+  /private/tmp/lts-lean-setup/formal-conjectures-9097e2f/.lake/packages/Qq/.lake/build/lib/lean
+  /private/tmp/lts-lean-setup/formal-conjectures-9097e2f/.lake/packages/batteries/.lake/build/lib/lean
+  /private/tmp/lts-lean-setup/formal-conjectures-9097e2f/.lake/packages/Cli/.lake/build/lib/lean
+Clean working directory contained only PanSun.lean before compilation.
+Command: lean -j 3 -o PanSun.olean PanSun.lean
+PanSun.lean:8996:5: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+PanSun.lean:9040:26: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+PanSun.lean:9255:80: warning: This simp argument is unused:
+  Finset.inter_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sieveKernel, sieveMask_singleton, hi, hj, Ne.symm hij, div_eq_mul_inv, pow_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PanSun.lean:9233:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PanSun.lean:9233:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PanSun.lean:9240:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PanSun.lean:9240:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PanSun.lean:9251:81: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PanSun.lean:9256:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PanSun.lean:9267:10: warning: Variable name `d` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _d
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+PanSun.lean:9268:11: warning: Variable name `z` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _z
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+PanSun.lean:9571:62: warning: This simp argument is unused:
+  Finset.Subset.rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sieveCoeff, Finset.card_singleton, le_refl, and_self, if_true, pow_one, abs_mul, abs_neg,
+    abs_of_nonneg (show 0 ≤ (p - 1)⁻¹ from hw), abs_of_nonneg (show 0 ≤ p by linarith)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PanSun.lean:9781:21: warning: Try `simp at hj` instead of `simpa using hj`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+PanSun.lean:10118:4: warning: Variable name `hA` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hA
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+PanSun.lean:10213:26: warning: Variable name `hK` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hK
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+PanSun.lean:10387:4: warning: Variable name `hX` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hX
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+PanSun.lean:10492:48: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+PanSun.lean:10721:26: warning: Variable name `hL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+PanSun.lean:10762:1: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+PanSun.lean:10859:1: warning: Unused tactic linter: `change MaynardH2.HasBombieriVinogradov → _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'PanSun.theorem_1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PanSun.marked_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PanSun.remark_1_4a' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit status 0
+Elapsed seconds 48.24
+All three axiom audits matched the expected list.
