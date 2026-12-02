@@ -1,0 +1,8 @@
+'A181199.CycleFaces.homogeneous_faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.CycleFaces.graph_sink_faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.CycleFaces.alternating_cycle_faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.FreeEndpoints.free_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.FreeEndpoints.free_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.FreeEndpoints.single_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.FreeEndpoints.parallel_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.FreeEndpoints.two_edge_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]

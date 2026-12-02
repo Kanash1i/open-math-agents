@@ -1,0 +1,5 @@
+'A181199.Andreief.integral_det_mul_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.Andreief.cube_integral_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.Andreief.ordered_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.Andreief.collapse_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.Andreief.collapse_chain' depends on axioms: [propext, Classical.choice, Quot.sound]

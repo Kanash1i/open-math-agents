@@ -1,0 +1,2 @@
+'A181199.Folds.K3J0.folded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.Folds.K3J1.folded' depends on axioms: [propext, Classical.choice, Quot.sound]

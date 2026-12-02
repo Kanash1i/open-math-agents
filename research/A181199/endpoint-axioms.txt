@@ -1,0 +1,2 @@
+'A181199.EndpointSigns.three_in_chamber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.EndpointSigns.five_in_chamber' depends on axioms: [propext, Classical.choice, Quot.sound]

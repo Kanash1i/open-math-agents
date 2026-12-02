@@ -1,0 +1,7 @@
+'A181199.OrderVolume.ae_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.OrderVolume.chamber_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.OrderVolume.selected_orders_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.OrderVolume.tableau_region_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.OrderVolume.official_region_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.OrderVolume.integrated_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.OrderVolume.official_integrated_weight' depends on axioms: [propext, Classical.choice, Quot.sound]

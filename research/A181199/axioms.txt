@@ -1,0 +1,16 @@
+Lean 4.33.1, mathlib 0df444a360eaa60ab8c11dca51a86af692955474.
+The unmodified official statement is bundled as OMAStatements/S_oeis_a181199.lean.
+Upstream: https://github.com/lefttosolve2/open-math-agents/blob/6c078d7cc47f184ffe28561a4ca1ae11db0b9580/statements/oeis-a181199.lean
+Original statement SHA-256 3ef1142540322e44249fd9fd3a871e575d2f3eebadc77879b2523c3ee9e3b0a2.
+Its conjecture main is a placeholder. None of the eight declarations below depends on that placeholder.
+Mathematical source: https://github.com/minimumnz/open-math-agents/blob/8299a4ce2eceff23d134fffb9f5b73c3cd73bf38/research/five-row-tableaux/proof.typ
+Both new source files compiled successfully. The following lines are Lean's #print axioms output.
+
+'A181199.Interlacing.det_stepMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.Interlacing.fourDirections_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.Interlacing.valid_iff_step_determinants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.Interlacing.weight_eq_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.Interlacing.count_as_sum_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.Interlacing.sequence_as_sum_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.Volterra.convolution_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.Volterra.convolution_right' depends on axioms: [propext, Classical.choice, Quot.sound]

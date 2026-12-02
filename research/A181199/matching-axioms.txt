@@ -1,0 +1,2 @@
+'A181199.MatchingExpansion.five_row_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.MatchingExpansion.match5_as_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

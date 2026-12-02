@@ -1,0 +1,3 @@
+'A181199.SignedChambers.integrate_one_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.SignedChambers.alternating_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.SignedChambers.five_matchings_ae' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'A181199.ShortCycles.cubeMeasure_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.ShortCycles.reflect_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.ShortCycles.reflect_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.ShortCycles.four_edge_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]

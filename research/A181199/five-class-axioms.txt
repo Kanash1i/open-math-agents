@@ -1,0 +1,3 @@
+'A181199.ClassTable.Five.all_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.ClassTable.Five.weights_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.ClassTable.Five.sum_classes' depends on axioms: [propext, Classical.choice, Quot.sound]

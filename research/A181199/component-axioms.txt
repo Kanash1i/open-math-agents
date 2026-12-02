@@ -1,0 +1,6 @@
+'A181199.ComponentMeasure.joint_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.ComponentMeasure.iterated_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.Networks.value_disjointUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.Networks.value_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.Networks.value_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A181199.Networks.value_pinnedPath' depends on axioms: [propext, Classical.choice, Quot.sound]
