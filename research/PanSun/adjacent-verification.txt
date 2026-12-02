@@ -1,0 +1,3 @@
+'PanSun.bracketed_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PanSun.adjacent_patterns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PanSun.homogeneous_window_boundaries' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -16,6 +16,14 @@ For a cluster threshold $k$, put $L=\prod_{u=1}^k(4^u-1)$ and $Q=8L^2$. Use the 
 
 For the common-prime result, scale the offsets by a prime $P\equiv1\pmod4$ larger than the original width and the specified threshold. Place the endpoints in the residue class 1 modulo $P$. The unscaled differences are positive and smaller than $P$, so scaling inserts exactly one factor $P$ into every difference. Reciprocity makes its contribution to the endpoint symbols equal to one. The asserted uniformity follows from the order of the choices.
 
+## Adjacent runs and a research manuscript
+
+[AdjacentRuns.lean](AdjacentRuns.lean) proves three further consequences of Pan and Sun’s Theorem 1.3. For either orientation it proves the two adjacent-symbol patterns consisting of a long constant run and one opposite sign, with the opposite sign on either side. It also gives a bounded-diameter homogeneous core inside a maximal run and describes its boundary pairs. [Lean axiom audit](adjacent-verification.txt)
+
+The [boundary-pattern manuscript](boundary-patterns.md) gives a paper argument for two nonconstant families of full Legendre-symbol matrices on consecutive primes, motivated by Pan and Sun’s Remark 1.4(b). Its analytic step adapts Banks, Freiberg and Maynard’s partitioned sieve to a prescribed class modulo $2W$. A complete Lean verification of this manuscript remains open. [BoundaryIngredients.lean](BoundaryIngredients.lean) verifies the Jacobi reciprocity calculation and the counting inequality for three occupied groups. [Lean axiom audit for these two ingredients](boundary-ingredients-verification.txt)
+
+These additions were prepared by Kanash1i with OpenAI Codex assistance. The published prime-gap sieve is due to William D. Banks, Tristan Freiberg and James Maynard. The original constant-symbol theorem and the general matrix conjecture are due to Hao Pan and Zhi-Wei Sun. [BFM, Theorem 4.3](https://arxiv.org/abs/1404.5094) · [Pan and Sun, Theorem 1.3 and Remark 1.4](https://arxiv.org/abs/1406.5951)
+
 ## Reproduce
 
 The file imports only Mathlib. In a checkout of Mathlib at commit `0df444a360eaa60ab8c11dca51a86af692955474` with Lean 4.33.1, run the following commands. The second command accepts the absolute path to the downloaded proof.
@@ -26,3 +34,22 @@ lake env lean /path/to/PanSun.lean
 ```
 
 The three public declarations print their transitive axiom dependencies. Each reports only `propext`, `Classical.choice` and `Quot.sound`. [Verification log](verification.txt) · [Mathlib revision](https://github.com/leanprover-community/mathlib4/tree/0df444a360eaa60ab8c11dca51a86af692955474) · [License](LICENSE) · [Notice](NOTICE)
+
+
+To compile the additional files, copy all three Lean sources to one directory and run the following from the pinned Lake project. The example anchors every path returned by Lake before changing directories.
+
+```sh
+proof_dir=/absolute/path/to/research/PanSun
+lake env python3 - "$proof_dir" <<'PYRUN'
+import os
+from pathlib import Path
+import subprocess
+import sys
+
+proof = Path(sys.argv[1]).resolve()
+search = [str(Path(p).resolve()) for p in os.environ["LEAN_PATH"].split(os.pathsep) if p]
+env = dict(os.environ, LEAN_PATH=os.pathsep.join([str(proof), *search]))
+for name in ("PanSun", "AdjacentRuns", "BoundaryIngredients"):
+    subprocess.run(["lean", "-o", name + ".olean", name + ".lean"], cwd=proof, env=env, check=True)
+PYRUN
+```
